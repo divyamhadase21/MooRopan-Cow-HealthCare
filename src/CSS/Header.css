@@ -1,0 +1,116 @@
+
+
+/* .nav-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  /*justify-content: start;*/
+ 
+  /* .nav-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* 🔥 THIS IS IMPORTANT */
+*/
+
+
+/* Logo */
+/* .logo-container img {
+  height: 80px;
+   justify-content: start;
+} */
+
+
+
+/* Active link
+.nav-links .active {
+  border-bottom: 3px solid #ff4d00;
+  padding-bottom: 4px;
+} */
+
+/* Language Switch */
+.language-switcher select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background: white;
+  cursor: pointer;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  width: 100%;
+  /* background: #f2f2f2; */
+  background: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 14px 0;
+}
+
+/* Container */
+.header-container {
+  width: 100%;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+/* Logo */
+.logo img {
+  height: 75px;
+}
+
+/* Right Section */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 35px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ff4d00;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #cc3d00;
+}
+
+/* Active Link */
+.nav-links a.active {
+  border-bottom: 3px solid #ff4d00;
+  padding-bottom: 4px;
+}
+
+/* Language Dropdown */
+.language-select select {
+  padding: 8px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background: white;
+}
+
+/* Prevent content hiding behind fixed navbar */
+body {
+  margin: 0;
+  padding-top: 105px;
+}

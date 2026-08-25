@@ -1,0 +1,105 @@
+/* Full Background */
+.mastisense-section {
+  background-color: #efd3a5; /* light cream like screenshot */
+  padding: 60px 80px;
+  min-height: 100vh;
+  margin-top: 50px;
+
+}
+
+/* Main Big Title */
+.mastisense-title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 800;
+  color: #ff6a00;
+  margin-bottom: 60px;
+}
+
+.mastisense-title sup {
+  font-size: 18px;
+  vertical-align: super;
+}
+
+/* Layout Container */
+.mastisense-container {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.mastisense-left {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.mastisense-left h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.mastisense-left p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.mastisense-left ul {
+  padding-left: 25px;
+}
+
+.mastisense-left li {
+  font-size: 20px;
+  margin-bottom: 18px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.mastisense-right iframe {
+  width: 100%;
+  max-width: 900px;
+  height: 500px;
+  
+}
+.mastisense-right {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+  margin-left: 60px;   /* 👈 left se space badhaya */
+}
+
+.mastisense-right iframe {
+  width: 100%;
+  max-width: 800px;
+  height: 450px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+.mastisense-right video {
+  width: 100%;
+  max-width: 650px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .mastisense-container {
+    flex-direction: column;
+  }
+
+  .mastisense-section {
+    padding: 40px 30px;
+  }
+
+  .mastisense-title {
+    font-size: 32px;
+  }
+}
+

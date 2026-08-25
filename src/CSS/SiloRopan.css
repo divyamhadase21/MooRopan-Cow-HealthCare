@@ -1,0 +1,107 @@
+/* Full Background */
+.siloropan-section {
+  background-color: #efd3a5;
+  padding: 60px 80px;
+  min-height: 100vh;
+  margin-top: 60px;
+}
+
+/* Main Big Title */
+.siloropan-title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 800;
+  color: #ff6a00;
+  margin-bottom: 60px;
+}
+
+.siloropan-title sup {
+  font-size: 18px;
+  vertical-align: super;
+}
+
+/* Layout */
+.siloropan-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* top alignment */
+  /* gap: 30px; */
+  flex-wrap: wrap; /* responsive stacking on small screens */
+}
+
+/* LEFT SIDE */
+.siloropan-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.siloropan-left h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  margin-top: 40px;
+  color: #111;
+}
+
+.siloropan-left p {
+  font-size: 20px;
+  line-height: 1.1;
+  color: #333; 
+  margin-bottom: 30px;
+}
+
+.siloropan-left ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.siloropan-left li {
+  font-size: 20px;
+  margin-bottom: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* CTA text */
+.cta-text {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 30px;
+  color: #ff6a00;
+}
+
+/* RIGHT SIDE VIDEO */
+.siloropan-right {
+  flex: 1.2;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-left: 80px; /* optional spacing from text */
+}
+
+.siloropan-right iframe {
+  width: 100%;
+  max-width: 850px;
+  height: 480px; /* desktop height */
+  border: none;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1000px) {
+  .siloropan-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .siloropan-right {
+    margin-left: 0;
+  }
+
+  .siloropan-right iframe {
+    height: 300px; /* smaller height on mobile */
+  }
+}

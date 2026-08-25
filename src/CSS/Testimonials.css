@@ -1,0 +1,101 @@
+.testimonials {
+  background: #e9e2d3;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.testimonial-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #5a3e2b;
+  border: 4px solid #5a3e2b;
+  display: inline-block;
+  padding: 12px 50px;
+  border-radius: 50px;
+  margin-bottom: 25px;
+}
+
+.testimonial-subtitle {
+  max-width: 750px;
+  margin: auto;
+  font-size: 18px;
+  color: #666;
+}
+
+/* Cards Container */
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+/* Card Design + Motion */
+.testimonial-card {
+  background: #fff;
+  width: 380px;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+  transform: translateY(0);
+}
+
+/* Hover Motion Effect */
+.testimonial-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.stars {
+  color: orange;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* 🔥 Bigger Video */
+.testimonial-video {
+  width: 100%;
+  height: 250px;          /* Video height increase */
+  object-fit: cover;      /* Proper fitting */
+  border-radius: 20px;
+  margin: 20px 0;
+  transition: transform 0.4s ease;
+}
+
+/* Video Zoom Effect */
+.testimonial-video:hover {
+  transform: scale(1.05);
+}
+
+/* Button */
+.testimonial-btn {
+  background: #ff6a00;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.testimonial-btn:hover {
+  background: #e65c00;
+  transform: scale(1.05);
+}
+
+.video-wrapper {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 15px;
+  margin: 15px 0;
+}
+
+.testimonial-video {
+  width: 100%;
+  height: 220px;
+  border-radius: 15px;
+}
